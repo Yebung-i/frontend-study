@@ -65,3 +65,13 @@ body {
   padding: 16px;
   color: #777;
 }
+
+.list-box {
+  max-width: 1000px;
+  margin: 16px auto 0;
+}
+
+#quake-list li.strong {
+  color: #d33;
+  font-weight: bold;
+}
