@@ -23,3 +23,5 @@ for (const quake of quakes) {
         console.log(`약한 지진 : ${quake.place} (M${quake.magnitude})`);
     }
 }
+
+console.log(`M5 이상: ${count}건`);
